@@ -93,7 +93,6 @@ class MyApp extends StatelessWidget {
 
                 const SizedBox(height: 10),
 
-                // bloco topo
                 Container(
                   width: double.infinity,
                   height: 280,
@@ -101,7 +100,6 @@ class MyApp extends StatelessWidget {
                   color: const Color.fromARGB(255, 255, 152, 236),
                 ),
 
-                // linha 3 blocos
                 Row(
                   children: [
                     Expanded(
@@ -130,7 +128,7 @@ class MyApp extends StatelessWidget {
                   ],
                 ),
 
-                // linha 4 blocos
+                
                 Row(
                   children: [
                     Expanded(
@@ -167,7 +165,7 @@ class MyApp extends StatelessWidget {
                   ],
                 ),
 
-                // rodapé
+              
                 Container(
                   width: double.infinity,
                   height: 60,
